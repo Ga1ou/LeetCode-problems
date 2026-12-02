@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">LeetCode problems</title>
+  <desc id="d">Banner: a code editor with coloured lines of code and a label that says Accepted.</desc>
+  <defs>
+    <clipPath id="card"><rect x="0" y="0" width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="860" cy="70" r="170" fill="#D6E8EE"/><circle cx="520" cy="350" r="120" fill="#F8E6B8"/>
+<g transform="rotate(-4 726 176)"><rect x="564" y="76" width="340" height="220" rx="18" fill="#1F3B3A" opacity="0.18"/><rect x="556" y="66" width="340" height="220" rx="18" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4"/><path d="M556 108 V84 Q556 66 574 66 H878 Q896 66 896 84 V108 Z" fill="#1F3B3A" stroke="#1F3B3A" stroke-width="4"/><text x="576" y="94" class="sans" font-size="16" font-weight="700" letter-spacing="2" fill="#FFFFFF">solution.py</text><rect x="580" y="128" width="70" height="12" rx="6" fill="#E86A4F"/><rect x="660" y="128" width="120" height="12" rx="6" fill="#1F3B3A"/><rect x="604" y="154" width="50" height="12" rx="6" fill="#4E8FA8"/><rect x="664" y="154" width="150" height="12" rx="6" fill="#C9D3D2"/><rect x="628" y="180" width="90" height="12" rx="6" fill="#3E8E7E"/><rect x="728" y="180" width="60" height="12" rx="6" fill="#C9D3D2"/><rect x="628" y="206" width="140" height="12" rx="6" fill="#C9D3D2"/><rect x="604" y="232" width="60" height="12" rx="6" fill="#E86A4F"/><rect x="674" y="232" width="80" height="12" rx="6" fill="#1F3B3A"/><rect x="756" y="244" width="124" height="32" rx="16" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><path d="M772 260 l7 7 l12 -13" fill="none" stroke="#1F3B3A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="832" y="266" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#1F3B3A">Accepted</text></g><text x="918" y="150" text-anchor="middle" class="mono" font-size="56" font-weight="700" fill="#E86A4F" transform="rotate(8 918 150)">{ }</text>
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">PYTHON · 演算法</text>
+    <text x="62" y="166" class="serif" font-size="40" font-weight="700" fill="#1F3B3A">LeetCode problems</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">中等難度題目的解法筆記</text>
+    <g class="sans" font-size="15" font-weight="600"><rect x="64" y="234" width="78" height="34" rx="17" fill="#F6DCD2"/><text x="103" y="256" text-anchor="middle" fill="#1F3B3A">Medium</text><rect x="154" y="234" width="78" height="34" rx="17" fill="#CFE6DC"/><text x="193" y="256" text-anchor="middle" fill="#1F3B3A">Python</text><rect x="244" y="234" width="86" height="34" rx="17" fill="#D6E8EE"/><text x="286" y="256" text-anchor="middle" fill="#1F3B3A">解題筆記</text></g>
+  </g>
+</svg>
